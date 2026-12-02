@@ -1,0 +1,103 @@
+/* clip, not hidden: hidden creates a scroll container, which breaks view() */
+.section {
+  padding: 140px var(--gutter) 160px;
+  overflow: clip;
+  background: var(--electric);
+  color: var(--paper);
+}
+
+.inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 64px;
+  max-width: var(--page);
+  margin: 0 auto;
+}
+
+.text {
+  flex: 1 1 420px;
+  min-width: 0;
+}
+
+.heading {
+  font-size: clamp(72px, 10vw, 170px);
+  line-height: 0.86;
+}
+
+.lead {
+  max-width: 460px;
+  margin: 32px 0 40px;
+  font-size: 18px;
+  line-height: 1.6;
+}
+
+.caps {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.cap {
+  padding: 10px 18px;
+  border: 1.5px solid var(--paper);
+  border-radius: var(--radius-pill);
+  font-size: 15px;
+}
+
+.fan {
+  position: relative;
+  flex: 1 1 480px;
+  min-width: 0;
+  height: 520px;
+  container-type: inline-size;
+}
+
+/* Card width and offsets scale with the fan, so it fits at any width. */
+.card {
+  --w: min(300px, 47cqw);
+  --u: min(1px, 0.15cqw);
+
+  position: absolute;
+  top: 20px;
+  left: 50%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  width: var(--w);
+  margin-left: calc(var(--w) / -2);
+  aspect-ratio: 4 / 5;
+  padding: min(24px, 4.5cqw);
+  overflow: hidden;
+  border: var(--line);
+  border-radius: var(--radius-card);
+  background: var(--bg);
+  color: var(--fg);
+  box-shadow: 0 20px 40px rgb(0 0 0 / 20%);
+  transform: translateX(calc(var(--x) * var(--u))) rotate(var(--r));
+}
+
+.image {
+  object-fit: cover;
+}
+
+.tag {
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+}
+
+.title {
+  font-size: clamp(24px, 7cqw, 40px);
+  line-height: 0.95;
+}
+
+.placeholder {
+  font-size: 11px;
+}
+
+@media (max-width: 560px) {
+  .fan {
+    height: 300px;
+  }
+}

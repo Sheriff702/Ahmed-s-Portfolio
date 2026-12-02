@@ -1,281 +1,327 @@
-import img from "./assets/images/ahmed.png";
-import logo from "./assets/images/Creatune.png";
+import img from "./assets/images/ahmed-cutout.webp";
+import heroImg from "./assets/images/ahmedny.jpg";
 import img2 from "./assets/images/thewiggleapp.webp";
 import img3 from "./assets/images/djpage.webp";
 import img4 from "./assets/images/hypernetwork.webp";
-import img5 from "./assets/images/hyperflapper.webp";
-import img6 from "./assets/images/guessing.webp";
-import img7 from "./assets/images/tictactoe.webp";
-import img8 from "./assets/images/fylo.webp";
 import img9 from "./assets/images/issue-tracker.webp";
 import img10 from "./assets/images/frimark.webp";
-import img11 from "./assets/images/Pondeo.png";
-import img12 from "./assets/images/Moon.png";
-import img13 from "./assets/images/carousel.png";
-import img14 from "./assets/images/wilfix.jpeg";
-import img15 from "./assets/images/Pastell.jpeg";
+import img12 from "./assets/images/Moon.webp";
+import savemealImg from "./assets/images/savemeal.webp";
+import wilfixImg from "./assets/images/wilfix.jpeg";
+import pastellImg from "./assets/images/Pastell.jpeg";
+import pondeoImg from "./assets/images/Pondeo.png";
+import andyImg from "./assets/images/carousel.webp";
+import hyperflapperImg from "./assets/images/hyperflapper.webp";
+import fyloImg from "./assets/images/fylo.webp";
+import guessingImg from "./assets/images/guessing.webp";
+import tictactoeImg from "./assets/images/tictactoe.webp";
 
-const logotext = "AHMED SHARIF";
-const logoimg = logo;
+// Set NEXT_PUBLIC_SITE_URL if the site moves to another domain.
 const meta = {
-  title: "Ahmed Sharif",
+  title: "Ahmed Sharif — Developer, designer & founder",
   description:
-    "I’m Ahmed Sharif and im a frontend developer and designer. I love coding and i code cool websites. I develop mobile apps. I'm the guy that everyone wants to work with because i'm so cool and i can code cool websites.",
-};
-const CopyRight = {
-  year: "2023",
-};
-
-const introdata = {
-  title: "I’m Ahmed Sharif and I",
-  animated: {
-    first: "Love Coding",
-    second: "Code Cool Websites",
-    third: " Develop Mobile Apps",
-  },
-  description:
-    "I'm the guy that everyone wants to work with because i'm so cool and i can code cool websites... Atleast that's what i believe 😉 ",
-  your_img_url: img,
+    "I build apps, design brands and make the content that launches them. Founder & CTO at SaveMeal, based in Stockholm.",
+  url:
+    process.env.NEXT_PUBLIC_SITE_URL ||
+    "https://ahmed-s-portfolio-beryl.vercel.app",
 };
 
-const dataabout = {
-  title: "About Me",
-  aboutme:
-    "👋 Hey there! I'm Ahmed Sharif, a 30-year-old tech enthusiast and creative thinker. Currently, I'm serving as the Chief Technology Officer (CTO) at Local Le Swued AB, a company I co-founded with the goal of transforming innovative ideas into reality.",
-
-  aboutme2:
-    "🚀 My career path has been anything but ordinary. While my days now revolve around coding and leading tech projects, I spent 13 incredible years as a DJ, filling nights with music and rhythm. This experience not only fueled my love for music but also shaped my approach to creativity and problem-solving.",
-
-  aboutme3:
-    "🎓 Right now, I'm diving deep into Frontend Development at Hyper Island, where I'm refining my skills in crafting seamless, user-friendly digital experiences. The fusion of my technical know-how and my creative background gives me a unique advantage in navigating the fast-paced world of technology.",
-
-  aboutme4:
-    "🌐 Over the years, I’ve worn many hats – from spinning records at vibrant venues to steering the ship of a tech startup. Each chapter has enriched my perspective and contributed to the diverse skill set I bring to every project.",
+const portrait = img;
+const intro = {
+  hello: "Hi, I’m Ahmed",
+  lead: "I design it, build it and make people care about it —",
+  highlight: "from first sketch to launch day.",
+  text: "Thirteen years as a DJ taught me to read a room. Now I read users — and lead the tech at SaveMeal, a platform that helps restaurants fill their tables.",
+  tags: ["Founder & CTO, SaveMeal", "Creatune studio", "Ex-DJ", "Hyper Island"],
 };
-const worktimeline = [
-  {
-    jobtitle: "Founder & CTO",
-    where: "SaveMeal AB ",
-    date: "2025 April - Present",
-  },
-  {
-    jobtitle: "Co-Founder & CTO ",
-    where: "The Wiggle App(Local le Swued AB)",
-    date: "2023 - Present",
-  },
-  {
-    jobtitle: "COO",
-    where: "NBH Snacks AB",
-    date: "2025 April - 2025 November",
-  },
-  {
-    jobtitle: "Software Engineer",
-    where: "CodeOC AB",
-    date: "2024 November - 2025 May",
-  },
-  {
-    jobtitle: "Production Manager",
-    where: "Postnord, Örebro Län",
-    date: "2017 - 2021",
-  },
-  {
-    jobtitle: "Dj",
-    where: "Worldwide",
-    date: "2011 - Present",
-  },
+const heroPortrait = heroImg;
+const cv = "/cv/CV.pdf";
+
+const email = "ahmed.sharif@live.se";
+
+const nav = [
+  { label: "Work", href: "#work" },
+  { label: "Design & SoMe", href: "#some" },
+  { label: "Creatune", href: "#brand" },
+  { label: "Say hi", href: "#hi", primary: true },
 ];
 
-const skills = [
+// `span` is the width: a row adds up to 6. `github` and `focus` (image crop) are optional.
+const work = [
   {
-    name: "HTML & CSS",
-    description:
-      "I love creating clean, responsive layouts and exploring new CSS techniques.",
+    name: "SaveMeal",
+    span: 4,
+    stack: "React Native",
+    img: savemealImg,
+    link: "https://savemeal.app",
   },
   {
-    name: "Photoshop",
-    description:
-      "A tool I frequently use to design creative and engaging user interfaces.",
-  },
-  {
-    name: "JavaScript",
-    description:
-      "A language I work with daily. I'm always exploring new libraries and patterns.",
-  },
-  {
-    name: "Figma",
-    description:
-      "My go-to tool for prototyping and wireframing, keeping things visually organized.",
-  },
-  {
-    name: "React",
-    description:
-      "I enjoy building interactive UIs and constantly learning new best practices.",
-  },
-  {
-    name: "Next.js",
-    description:
-      "Currently diving deeper into server-side rendering and static site generation.",
-  },
-  {
-    name: "TailwindCSS",
-    description:
-      "I love the efficiency it brings to creating responsive, utility-first designs.",
-  },
-  {
-    name: "Node.js",
-    description:
-      "I'm improving my skills in backend development and learning more about APIs.",
-  },
-];
-const services = [
-  {
-    title: "UI & UX Design",
-    description:
-      "I’m passionate about crafting intuitive and visually appealing user interfaces. For me, it's all about creating seamless user experiences that not only function but also leave a lasting impression. Fun fact: I often draw inspiration from my time as a DJ – finding the perfect balance between creativity and structure is key in both music and design.",
-  },
-  {
-    title: "Mobile Apps",
-    description:
-      "I love bringing ideas to life through cutting-edge mobile app development. From concept to deployment, I specialize in building responsive, feature-rich applications tailored to modern user needs. If you're interested in pairing up for some collaborative programming or working in an agile environment, let’s connect!",
-  },
-  {
-    title: "Custom Web Solutions",
-    description:
-      "Whether it's a dynamic website or a complex web application, I enjoy crafting unique, tailored web solutions to meet specific needs. I'm always up for a challenge and thrive on delivering custom solutions that stand out in a crowded digital space.",
-  },
-];
-
-const dataportfolio = [
-  {
-    img: img14,
-    description:
-      "I built a website for a company called Wilfix. The website is built with Vite and tailwindCSS. The website is available on Web and both android and ios.",
+    name: "Wilfix",
+    span: 2,
+    stack: "Vite · Tailwind",
+    img: wilfixImg,
     link: "https://wilfix.se/",
   },
-
   {
-    img: img3,
-    description: "I built a Website for Djs",
-    link: "https://dj-jusuf.netlify.app/",
-    github: "https://github.com/Sheriff702/Dj-Jusuf",
+    name: "Pastell",
+    span: 2,
+    stack: "Next.js · Tailwind",
+    img: pastellImg,
+    link: "https://passwe.netlify.app/",
   },
   {
+    name: "Wiggle App",
+    span: 4,
+    stack: "React Native",
+    img: img2,
+    link: "https://thewiggleapp.com/",
+  },
+  {
+    name: "Andy Brandy",
+    span: 3,
+    stack: "Next.js · Tailwind",
+    img: andyImg,
+    link: "https://master--andybrandy.netlify.app/",
+  },
+  {
+    name: "Pondeo",
+    span: 3,
+    stack: "React",
+    img: pondeoImg,
+    link: "https://group10pondeo.netlify.app/",
+  },
+  {
+    name: "Frimark",
+    span: 4,
+    stack: "React · PWA",
     img: img10,
-    description:
-      "Introducing Frimark, your go-to children's clothing store! Find the best outfits for your little ones at our React-based PWA. Shop conveniently on the web, Android, and iOS platforms.",
     link: "https://zippy-parfait-feebde.netlify.app/",
     github: "https://github.com/Quantinx/childrensClothesStore",
   },
   {
+    name: "DJ Jusuf",
+    span: 2,
+    stack: "Web",
+    img: img3,
+    link: "https://dj-jusuf.netlify.app/",
+    github: "https://github.com/Sheriff702/Dj-Jusuf",
+  },
+  {
+    name: "Hypernetwork",
+    span: 2,
+    stack: "React",
     img: img4,
-    description:
-      "Its a website i built for a company called Hypernetwork. The website is built with react. The website is available on Web and both android and ios.",
     link: "https://hypernetworkfed25.github.io/hypernetwork",
     github: "https://github.com/hypernetworkfed25/hypernetwork",
   },
   {
-    img: img2,
-    description:
-      "Introducing The Wiggle App, your ultimate nightlife companion! Discover the hottest parties, events, clubs, and bars in your city. Available on Android and iOS.",
-    link: "https://thewiggleapp.com/",
-    github: "",
-    description2:
-      "This app i can not show you the code because it's a company project",
-  },
-  {
-    img: img5,
-    description:
-      "this is a game we developed. The game is called Hyperflapper. It's a game where you can play and compete with your friends. The game is available on Web only ",
-    link: "https://simon-rosengren.github.io/Group-8-Project/",
-    github: "https://github.com/simon-rosengren/Group-8-Project",
-  },
-
-  {
-    img: img6,
-    description:
-      "A little fun guessing game i built. The game is built with Javascript",
-    link: "https://sheriff702.github.io/javascript/",
-    github: "https://github.com/Sheriff702/javascript",
-  },
-
-  {
-    img: img7,
-    description:
-      "A little Tic Tac Toe game i built. The game is built with React",
-    link: "https://main--tictagame.netlify.app/",
-    github: "https://github.com/Sheriff702/tic-tac-toe",
-  },
-  {
-    img: img8,
-    description: "A landing page i built with HTML and CSS",
-    link: "https://main--fylooland.netlify.app/",
-  },
-  {
-    img: img15,
-    description:
-      "I built a website for a company called Pastell. The website is built with NextJS and tailwindCSS. The website is available on Web and both android and ios.",
-    link: "https://passwe.netlify.app/",
-  },
-  {
+    name: "Issue Tracker",
+    span: 4,
+    stack: "Next.js · Node",
     img: img9,
-    description:
-      "A Issue tracker me and my classmates built with backend. It is build in NEXT.js and the backend is build with Node.js and postgresql.",
     link: "https://issuetracker-team8.vercel.app/",
-    github: "https://github.com/arixstudio/issue-tracker",
   },
   {
-    img: img11,
-    description:
-      "We had a project where we had to build a website for a company. The website is built with React. OBS: I can not give you the code because it's a company project",
-    link: "https://group10pondeo.netlify.app/",
-  },
-  {
+    name: "Artemareon",
+    span: 3,
+    stack: "JavaScript",
     img: img12,
-    description: `  I'm glad to share a website we built for our course with my classmates. This website will take you through the fascinating history of space. 
-    (For the best visualisation, please use a desktop.)`,
     link: "https://hyperispace.github.io/artemareon/",
   },
   {
-    img: img13,
-    description: ` A website i built for a client. The website is built with Next.JS and tailwindCSS . The website is available on Web and both android and ios.`,
-    link: "https://master--andybrandy.netlify.app/",
+    name: "Hyperflapper",
+    span: 3,
+    stack: "Web game",
+    img: hyperflapperImg,
+    link: "https://simon-rosengren.github.io/Group-8-Project/",
+    github: "https://github.com/simon-rosengren/Group-8-Project",
+  },
+  {
+    name: "Fylo",
+    span: 2,
+    stack: "HTML · CSS",
+    img: fyloImg,
+    focus: "left top",
+    link: "https://main--fylooland.netlify.app/",
+  },
+  {
+    name: "Guessing Game",
+    span: 2,
+    stack: "JavaScript",
+    img: guessingImg,
+    link: "https://sheriff702.github.io/javascript/",
+    github: "https://github.com/Sheriff702/javascript",
+  },
+  {
+    name: "Tic Tac Toe",
+    span: 2,
+    stack: "React",
+    img: tictactoeImg,
+    link: "https://main--tictagame.netlify.app/",
+    github: "https://github.com/Sheriff702/tic-tac-toe",
   },
 ];
 
-const CV = {
-  cvenglish: null,
-  cvswedish: "/cv/CV.pdf",
+const heroRows = [
+  ["Developer", "Designer"],
+  ["Designer", "Developer"],
+  ["SoMe", "Creator"],
+  ["Founder", "Entrepreneur"],
+];
+
+// Still hero words. `prefix` is set small in front of the word,
+// `indent` is how far from the left edge it rests.
+const heroWords = [
+  { word: "Designer", indent: "0.4em" },
+  { word: "Creator", prefix: "SoMe", indent: "1.6em" },
+  { word: "Developer", indent: "0.4em" },
+  { word: "Founder", indent: "1.7em" },
+];
+
+const info = ["Stockholm, SE & London, UK", "Apps · Brands · Social"];
+
+const introBar = {
+  tagline: "I build apps, design brands and create the content that launches them.",
+  place: "Stockholm, SE & London, UK",
+  work: { label: "See work", href: "#work" },
+  start: { label: "Start a project", href: "#hi" },
 };
 
-const contactConfig = {
-  YOUR_EMAIL: "Ahmed.sharif@hyperisland.se",
-  YOUR_FONE: "+46 (0)76 066 47 54",
-  description:
-    "Drop me a line if you have any questions or just want to say hi. I'll get back to you as soon as possible!",
-  // EmailJS configuration (set via environment variables for security)
-  YOUR_SERVICE_ID: process.env.NEXT_PUBLIC_EMAILJS_SERVICE_ID || "",
-  YOUR_TEMPLATE_ID: process.env.NEXT_PUBLIC_EMAILJS_TEMPLATE_ID || "",
-  YOUR_USER_ID: process.env.NEXT_PUBLIC_EMAILJS_USER_ID || "",
-};
+const marquee = [
+  "React Native",
+  "Next.js",
+  "Figma",
+  "Photoshop",
+  "Instagram",
+  "TikTok",
+  "Firebase",
+];
 
-const socialprofils = {
-  github: "https://github.com/Sheriff702",
-  facebook: "https://www.facebook.com/poetens",
-  linkedin: "https://www.linkedin.com/in/sheriff702/",
-  twitter: "https://twitter.com/svarta_shunon",
-};
+const caps = [
+  "Brand identity",
+  "UI / UX",
+  "Instagram",
+  "TikTok",
+  "LinkedIn",
+  "Campaigns",
+  "Figma",
+  "Photoshop",
+];
+
+const jobs = [
+  {
+    role: "Founder & CTO",
+    where: "SaveMeal AB",
+    date: "2025 — now",
+    d: "A digital service for restaurants — sales, customer flows and time-limited offers. I lead all technical development.",
+  },
+  {
+    role: "Bartender",
+    where: "Haymarket by Scandic",
+    date: "2025 — now",
+    d: "High-tempo hotel bar with international guests — drinks, service, events and large parties.",
+  },
+  {
+    role: "COO",
+    where: "Tayst",
+    date: "May — Oct 2025",
+    d: "Ran operations and product development, coordinating production, design and marketing.",
+  },
+  {
+    role: "Systems Developer",
+    where: "Wrenchlane",
+    date: "2024 — 2025",
+    d: "Built the company website and mobile app in a startup environment.",
+  },
+  {
+    role: "Restaurant Manager & Co-owner",
+    where: "Pastell",
+    date: "2023 — 2024",
+    d: "Managed and co-owned a group of three restaurants — the business was sold in 2024.",
+  },
+  {
+    role: "Founder",
+    where: "Creatune (own studio)",
+    date: "Sole proprietorship",
+    d: "My frontend and design studio — client websites such as Wilfix, plus the Creatune identity itself.",
+  },
+  {
+    role: "Production Manager",
+    where: "PostNord",
+    date: "2017 — 2021",
+    d: "Scheduling and payroll for around 100 employees.",
+  },
+  {
+    role: "DJ",
+    where: "Worldwide",
+    date: "2011 — now",
+    d: "Thirteen-plus years reading rooms and building sets.",
+  },
+];
+
+// To show a real post: import the picture above and set `image: yourImport`.
+const posts = [
+  {
+    tag: "BRAND",
+    t: "Logo kit",
+    bg: "#F4F1EA",
+    fg: "#161616",
+    r: "-14deg",
+    x: -150,
+    image: null,
+  },
+  {
+    tag: "TIKTOK",
+    t: "Behind the build",
+    bg: "#161616",
+    fg: "#F4F1EA",
+    r: "-5deg",
+    x: -50,
+    image: null,
+  },
+  {
+    tag: "STORY",
+    t: "Tonight only",
+    bg: "#D9FF3F",
+    fg: "#161616",
+    r: "5deg",
+    x: 50,
+    image: null,
+  },
+  {
+    tag: "INSTAGRAM",
+    t: "Your table is waiting",
+    bg: "#F4F1EA",
+    fg: "#161616",
+    r: "14deg",
+    x: 150,
+    image: null,
+  },
+];
+
+const socials = [
+  { label: "GitHub", href: "https://github.com/Sheriff702" },
+  { label: "LinkedIn", href: "https://www.linkedin.com/in/sheriff702/" },
+  { label: "X", href: "https://twitter.com/svarta_shunon" },
+  { label: "Facebook", href: "https://www.facebook.com/poetens" },
+];
+
 export {
-  CopyRight,
-  CV,
   meta,
-  dataabout,
-  dataportfolio,
-  worktimeline,
-  skills,
-  services,
-  introdata,
-  contactConfig,
-  socialprofils,
-  logotext,
-  logoimg,
+  portrait,
+  heroPortrait,
+  intro,
+  cv,
+  email,
+  nav,
+  work,
+  heroRows,
+  heroWords,
+  info,
+  introBar,
+  marquee,
+  caps,
+  jobs,
+  posts,
+  socials,
 };

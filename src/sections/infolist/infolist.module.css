@@ -1,0 +1,42 @@
+/* Place on the left, focus on the right, Scroll exactly in the middle */
+.list {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+  gap: 16px;
+  margin: 0 var(--gutter);
+  padding: 22px var(--gutter);
+  border-top: var(--line);
+  font-size: 15px;
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+.list li:nth-child(2) {
+  grid-column: 3;
+  text-align: right;
+}
+
+.scroll {
+  grid-row: 1;
+  grid-column: 2;
+}
+
+@media (max-width: 720px) {
+  .list {
+    grid-template-columns: auto auto;
+    gap: 20px 8px;
+    padding: 18px 0 0;
+    font-size: clamp(12px, 3.6vw, 15px);
+  }
+
+  .list li:nth-child(2) {
+    grid-column: 2;
+  }
+
+  .scroll {
+    grid-row: 2;
+    grid-column: 1 / -1;
+    text-align: center;
+  }
+}
