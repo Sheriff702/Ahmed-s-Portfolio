@@ -6,9 +6,11 @@ import img4 from "./assets/images/hypernetwork.webp";
 import img9 from "./assets/images/issue-tracker.webp";
 import img10 from "./assets/images/frimark.webp";
 import img12 from "./assets/images/Moon.webp";
-import savemealImg from "./assets/images/savemeal.webp";
+import savemealImg from "./assets/images/savemealapp.png";
+import lantzImg from "./assets/images/lantz.png";
 import wilfixImg from "./assets/images/wilfix.jpeg";
-import pastellImg from "./assets/images/Pastell.jpeg";
+import wildImg from "./assets/images/wilfixmobil.png";
+import pastellImg1 from "./assets/images/pastellweb.png";
 import pondeoImg from "./assets/images/Pondeo.png";
 import andyImg from "./assets/images/carousel.webp";
 import hyperflapperImg from "./assets/images/hyperflapper.webp";
@@ -29,8 +31,8 @@ const meta = {
 const portrait = img;
 const intro = {
   hello: "Hi, I’m Ahmed",
-  lead: "I design it, build it and make people care about it —",
-  highlight: "from first sketch to launch day.",
+  lead: "At Creatune, we make brands impossible to ignore",
+  highlight: "and experiences hard to forget.",
   text: "Thirteen years as a DJ taught me to read a room. Now I read users — and lead the tech at SaveMeal, a platform that helps restaurants fill their tables.",
   tags: ["Founder & CTO, SaveMeal", "Creatune studio", "Ex-DJ", "Hyper Island"],
 };
@@ -46,38 +48,59 @@ const nav = [
   { label: "Say hi", href: "#hi", primary: true },
 ];
 
-// `span` is the width: a row adds up to 6. `github` and `focus` (image crop) are optional.
+// `span` is the width: a row adds up to 6. Set `height` per image as needed.
 const work = [
   {
     name: "SaveMeal",
-    span: 4,
+    span: 2,
+    fit: "contain",
+    height: "100%",
     stack: "React Native",
     img: savemealImg,
     link: "https://savemeal.app",
   },
   {
-    name: "Wilfix",
-    span: 2,
-    stack: "Vite · Tailwind",
-    img: wilfixImg,
-    link: "https://wilfix.se/",
-  },
-  {
-    name: "Pastell",
-    span: 2,
-    stack: "Next.js · Tailwind",
-    img: pastellImg,
-    link: "https://passwe.netlify.app/",
-  },
-  {
     name: "Wiggle App",
-    span: 4,
+    fit: "contain",
+    height: "100%",
+    span: 2,
     stack: "React Native",
     img: img2,
     link: "https://thewiggleapp.com/",
   },
   {
+    name: "Wilfix",
+    fit: "cover",
+    height: "100%",
+    span: 2,
+    stack: "Vite · Tailwind",
+    img: wildImg,
+    link: "https://wilfix.se/",
+  },
+  {
+    name: "Lantz Estate Partner/Nya Lokaler",
+    fit: "cover",
+    height: "clamp(380px, 27vw, 470px)",
+    span: 3,
+    stack: "NextJS · Tailwind · Strapi ·  Firebase",
+    img: lantzImg,
+    link: "https://lantzestatepartner.se/",
+  },
+
+  {
+    name: "Pastell",
+    fit: "cover",
+    height: "clamp(380px, 27vw, 470px)",
+    span: 3,
+    stack: "Next.js · Tailwind",
+    img: pastellImg1,
+    link: "https://passwe.netlify.app/",
+  },
+
+  {
     name: "Andy Brandy",
+    fit: "cover",
+    height: "clamp(380px, 27vw, 470px)",
     span: 3,
     stack: "Next.js · Tailwind",
     img: andyImg,
@@ -85,6 +108,8 @@ const work = [
   },
   {
     name: "Pondeo",
+    fit: "cover",
+    height: "clamp(380px, 27vw, 470px)",
     span: 3,
     stack: "React",
     img: pondeoImg,
@@ -92,7 +117,9 @@ const work = [
   },
   {
     name: "Frimark",
-    span: 4,
+    fit: "cover",
+    height: "clamp(380px, 27vw, 470px)",
+    span: 2,
     stack: "React · PWA",
     img: img10,
     link: "https://zippy-parfait-feebde.netlify.app/",
@@ -100,7 +127,9 @@ const work = [
   },
   {
     name: "Sheriff Beatz",
-    span: 2,
+    fit: "cover",
+    height: "clamp(380px, 27vw, 470px)",
+    span: 4,
     stack: "Web",
     img: img3,
     link: "https://sheriffbeatz.netlify.app/",
@@ -108,7 +137,9 @@ const work = [
   },
   {
     name: "Hypernetwork",
-    span: 2,
+    fit: "cover",
+    height: "clamp(380px, 27vw, 470px)",
+    span: 4,
     stack: "React",
     img: img4,
     link: "https://hypernetworkfed25.github.io/hypernetwork",
@@ -116,13 +147,17 @@ const work = [
   },
   {
     name: "Issue Tracker",
-    span: 4,
+    span: 2,
+    fit: "cover",
+    height: "clamp(380px, 27vw, 470px)",
     stack: "Next.js · Node",
     img: img9,
     link: "https://issuetracker-team8.vercel.app/",
   },
   {
     name: "Artemareon",
+    fit: "cover",
+    height: "clamp(380px, 27vw, 470px)",
     span: 3,
     stack: "JavaScript",
     img: img12,
@@ -130,6 +165,8 @@ const work = [
   },
   {
     name: "Hyperflapper",
+    fit: "cover",
+    height: "clamp(380px, 27vw, 470px)",
     span: 3,
     stack: "Web game",
     img: hyperflapperImg,
@@ -138,6 +175,8 @@ const work = [
   },
   {
     name: "Fylo",
+    fit: "cover",
+    height: "clamp(380px, 27vw, 470px)",
     span: 2,
     stack: "HTML · CSS",
     img: fyloImg,
@@ -146,6 +185,8 @@ const work = [
   },
   {
     name: "Guessing Game",
+    fit: "cover",
+    height: "clamp(380px, 27vw, 470px)",
     span: 2,
     stack: "JavaScript",
     img: guessingImg,
@@ -154,6 +195,8 @@ const work = [
   },
   {
     name: "Tic Tac Toe",
+    fit: "contain",
+    height: "clamp(380px, 27vw, 470px)",
     span: 2,
     stack: "React",
     img: tictactoeImg,
