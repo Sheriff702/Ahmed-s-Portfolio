@@ -99,7 +99,7 @@ const work = [
     github: "https://github.com/Quantinx/childrensClothesStore",
   },
   {
-    name: "DJ Jusuf",
+    name: "Sheriff Beatz",
     span: 2,
     stack: "Web",
     img: img3,
@@ -181,7 +181,8 @@ const heroWords = [
 const info = ["Stockholm, SE & London, UK", "Apps · Brands · Social"];
 
 const introBar = {
-  tagline: "I build apps, design brands and create the content that launches them.",
+  tagline:
+    "I build apps, design brands and create the content that launches them.",
   place: "Stockholm, SE & London, UK",
   work: { label: "See work", href: "#work" },
   start: { label: "Start a project", href: "#hi" },
