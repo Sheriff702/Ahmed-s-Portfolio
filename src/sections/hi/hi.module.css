@@ -1,0 +1,42 @@
+.section {
+  padding: 140px var(--gutter) 0;
+  text-align: center;
+}
+
+.lead {
+  margin-bottom: 12px;
+  font-size: 18px;
+}
+
+/* 72px minimum (reference: 120px) so "SAY HI." fits a 390px screen */
+.big {
+  display: block;
+  font-size: clamp(72px, 24vw, 380px);
+  line-height: 0.85;
+}
+
+.email {
+  margin-top: 24px;
+  font-size: 20px;
+  font-weight: 500;
+}
+
+.footer {
+  padding: 100px var(--gutter) 48px;
+  font-size: 14px;
+}
+
+.bar {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 16px;
+  padding-top: 20px;
+  border-top: var(--line);
+}
+
+.socials {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 22px;
+}

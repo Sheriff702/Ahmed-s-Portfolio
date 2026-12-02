@@ -1,98 +1,192 @@
+/* --font-display and --font-body are set in pages/_app.js (next/font). */
 :root {
-  --bg-color: #0c0c0c;
-  --primary-color: #0d0d0d;
-  --secondary-color: #fff;
-  --third-color: red;
-  --text-color: #fff;
-  --text-color-2: #fff;
-  --text-color-3: rgb(204, 0, 0);
-  --overlay-color: rgb(12 12 12 / 63%);
+  /* Brand */
+  --ink: #161616; /* text, logo, dark sections */
+  --paper: #f4f1ea; /* background */
+  --orange: #ff914d; /* signature – surfaces, buttons, cards (ink text on top) */
+  --cobalt: #2436c9; /* accent – links, accent words, blue sections (paper/white text on top) */
+
+  /* Neutrals */
+  --sand: #e6e2d8;
+  --white: #ffffff;
+  --muted: #555555;
+
+  /* Aliases so existing components keep working */
+  --electric: var(--cobalt);
+  --volt: var(--orange);
+
+  --line: 1.5px solid var(--ink);
+  --radius-card: 18px;
+  --radius-panel: 24px;
+  --radius-pill: 999px;
+  --gutter: 1vw;
+  --page: 1280px;
+  --logo: clamp(40px, 3.4vw, 72px);
+  --header-h: calc(48px + max(44px, var(--logo)));
 }
 
-[data-theme="light"] {
-  --bg-color: #ffffff;
-  --primary-color: #ffffff;
-  --secondary-color: #000;
-  --text-color: #000;
-  --text-color-2: #000;
-  --text-color-3: rgb(204, 0, 0);
-  --overlay-color: rgb(255 255 255 / 70%);
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
 }
 
-html,
-body {
-  height: 100%;
+html {
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
 }
 
 body {
   margin: 0;
-  height: 100%;
-  overflow-x: hidden;
-  overflow-y: visible;
-  background-color: var(--bg-color);
-  color: var(--text-color);
-  font-family: "Raleway", sans-serif;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--font-body);
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
-  padding-top: 60px;
-  border-left: 10px solid var(--primary-color);
-  border-right: 10px solid var(--primary-color);
 }
 
-ul {
-  list-style: none;
+/* clip, not hidden: hidden creates a scroll container, which breaks view() */
+.root {
+  min-height: 100vh;
+  overflow-x: clip;
+}
+
+/* Header + fold fill the first screen, so the intro starts below it */
+.fold {
+  display: flex;
+  flex-direction: column;
+  min-height: calc(100svh - var(--header-h));
+}
+
+@media (max-width: 720px) {
+  :root {
+    --gutter: 4vw;
+    --logo: min(15vw, 64px);
+    --header-h: calc(48px + var(--logo));
+  }
+
+  /* Room for a browser bar that floats over the page */
+  .fold {
+    padding-bottom: 72px;
+  }
 }
 
 h1,
 h2,
-h3,
-h4,
-h5,
-h6 {
-  font-family: Marcellus;
-}
-
-a,
-a:hover {
-  color: var(--text-color);
+h3 {
+  margin: 0;
+  font-family: var(--font-display);
+  font-weight: 400;
+  text-transform: uppercase;
 }
 
 p {
-  word-break: break-word;
-  hyphens: auto;
+  margin: 0;
 }
 
-.ovhidden {
+ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+a {
+  color: var(--ink);
+  text-decoration: none;
+}
+
+a:hover {
+  color: var(--cobalt);
+}
+
+::selection {
+  background: var(--orange);
+  color: var(--ink);
+}
+
+:focus-visible {
+  outline: 3px solid var(--cobalt);
+  outline-offset: 3px;
+}
+
+/* On cobalt sections: orange focus ring for contrast */
+.on-blue :focus-visible {
+  outline-color: var(--orange);
+}
+
+.wrap {
+  max-width: var(--page);
+  margin-inline: auto;
+  padding-inline: var(--gutter);
+}
+
+.display {
+  font-family: var(--font-display);
+  font-weight: 400;
+  text-transform: uppercase;
+}
+
+.title {
+  font-size: clamp(64px, 9vw, 150px);
+  line-height: 0.9;
+}
+
+/* Accent text – cobalt only (orange text is not readable on paper) */
+.accent {
+  color: var(--cobalt);
+}
+
+/* Orange as a highlight behind text */
+.mark {
+  background: var(--orange);
+  color: var(--ink);
+  padding: 0 0.12em;
+}
+
+.pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 10px 18px;
+  border: var(--line);
+  border-radius: var(--radius-pill);
+  font-weight: 500;
+}
+
+/* Primary CTA – orange surface, ink text */
+.pill--orange,
+.pill--orange:hover {
+  border-color: var(--ink);
+  background: var(--orange);
+  color: var(--ink);
+}
+
+/* Secondary – cobalt surface, paper text */
+.pill--electric,
+.pill--electric:hover,
+.pill--cobalt,
+.pill--cobalt:hover {
+  border-color: var(--cobalt);
+  background: var(--cobalt);
+  color: var(--paper);
+}
+
+.pill--ink {
+  background: var(--ink);
+  color: var(--paper);
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
   overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
 }
 
-.text_2,
-.text_2:hover {
-  color: var(--text-color-2);
-}
-
-code {
-  font-family: source-code-pro, Menlo, Monaco, Consolas, "Courier New",
-    monospace;
-}
-
-.cursor__dot div {
-  z-index: 999999 !important;
-}
-
-.cursor__dot div:last-child {
-  background-color: var(--text-color-3) !important;
-}
-
-.cursor__dot div:first-child {
-  filter: invert(1);
-  background-color: var(--overlay-color) !important;
-}
-
-.color_pr {
-  color: var(--primary-color) !important;
-}
-
-.color_sec {
-  color: var(--secondary-color);
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
 }

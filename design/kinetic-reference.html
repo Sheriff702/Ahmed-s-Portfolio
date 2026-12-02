@@ -1,0 +1,261 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Ahmed Sharif — Kinetic Type</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&amp;family=Space+Grotesk:wght@400;500;700&amp;display=swap">
+<style>
+body{margin:0;background:#F4F1EA}
+a{color:#161616;text-decoration:none}a:hover{color:#2B3BFF}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes mq{to{transform:translateX(-50%)}}
+@keyframes l{from{transform:translateX(12%)}to{transform:translateX(-22%)}}
+@keyframes r{from{transform:translateX(-22%)}to{transform:translateX(12%)}}
+@keyframes pop{from{opacity:0;transform:translateY(80px) rotate(6deg)}}
+@keyframes fan{from{transform:none}}
+@keyframes dropin{from{transform:translateY(-120%)}}
+.ring{animation:spin 14s linear infinite}.mq{display:flex;width:max-content;animation:mq 22s linear infinite}
+.lt>span{display:inline-block;animation:dropin .9s cubic-bezier(.3,1.4,.5,1) both}
+.fc{transition:translate .4s}.fc:hover{translate:0 -20px}
+.tile{transition:transform .4s,box-shadow .4s}.tile:hover{transform:translate(-6px,-6px);box-shadow:10px 10px 0 #2B3BFF}
+@supports (animation-timeline: view()){
+.sl{animation:l linear both;animation-timeline:view()}.sr{animation:r linear both;animation-timeline:view()}
+.pp{animation:pop linear both;animation-timeline:view();animation-range:entry 0% cover 30%}
+.fan .fc{animation:fan linear both;animation-timeline:view();animation-range:entry 30% cover 60%}}
+@keyframes swatch{from{transform:translateY(100%)}}
+@keyframes scl{from{transform:scale(.7);opacity:.3}}
+@keyframes rot{from{transform:rotate(-90deg) scale(.6)}}
+.xp{background:linear-gradient(#2B3BFF,#2B3BFF) no-repeat 0 100%/100% 0;transition:background-size .5s cubic-bezier(.7,0,.2,1),color .3s}.xp:hover{background-size:100% 100%;color:#F4F1EA}
+.bento .tile img{transition:transform .8s cubic-bezier(.2,.7,.1,1)}.bento .tile:hover img{transform:scale(1.06)}
+@media (max-width:820px){.bento{grid-template-columns:1fr!important}.bento>*{grid-column:auto!important}}
+@supports (animation-timeline: view()){.sw{animation:swatch linear both;animation-timeline:view();animation-range:entry 0% cover 35%}
+.sc{animation:scl linear both;animation-timeline:view();animation-range:entry 0% cover 50%}.ro{animation:rot linear both;animation-timeline:view();animation-range:entry 0% cover 50%}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+</helmet>
+<div style="font-family: 'Space Grotesk', sans-serif; color: #161616; background: #F4F1EA; min-height: 100vh; overflow-x: clip">
+  <header style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 16px; padding: 24px 4vw; font-size: 15px; font-weight: 500">
+    <span style="font-family: Anton, sans-serif; font-size: 26px; letter-spacing: .02em">AHMED<span style="color:#2B3BFF">/</span>SHARIF</span>
+    <nav style="display: flex; gap: 10px; flex-wrap: wrap">
+      <a href="#work" style="border: 1.5px solid #161616; border-radius: 999px; padding: 10px 18px">Work</a>
+      <a href="#some" style="border: 1.5px solid #161616; border-radius: 999px; padding: 10px 18px">Design &amp; SoMe</a>
+      <a href="#brand" style="border: 1.5px solid #161616; border-radius: 999px; padding: 10px 18px">Creatune</a>
+      <a href="#hi" style="background: #2B3BFF; color: #F4F1EA; border-radius: 999px; padding: 11px 20px">Say hi</a>
+    </nav>
+  </header>
+
+  <section style="position: relative; padding: 24px 0 40px; font-family: Anton, sans-serif; text-transform: uppercase; line-height: .86; font-size: clamp(90px, 13.5vw, 220px); white-space: nowrap">
+    <div class="sl lt"><span>Developer</span> <span style="color: transparent; -webkit-text-stroke: 2px #161616; animation-delay: .1s">Developer</span></div>
+    <div class="sr lt" style="color: #2B3BFF"><span style="animation-delay: .15s">Designer</span> <span style="color: transparent; -webkit-text-stroke: 2px #2B3BFF; animation-delay: .25s">Designer</span></div>
+    <div class="sl lt"><span style="animation-delay: .3s">Social</span> <span style="color: transparent; -webkit-text-stroke: 2px #161616; animation-delay: .4s">Creator</span></div>
+    <div class="sr lt"><span style="animation-delay: .45s">Founder</span> <span style="color: transparent; -webkit-text-stroke: 2px #161616; animation-delay: .55s">Founder</span></div>
+    <div style="position: absolute; right: 8vw; top: 50%; width: 200px; height: 200px; transform: translateY(-50%)">
+      <svg class="ring" viewBox="0 0 200 200" width="200" height="200" role="img" aria-label="Available for projects"><defs><path id="c" d="M100,100 m-78,0 a78,78 0 1,1 156,0 a78,78 0 1,1 -156,0"></path></defs><circle cx="100" cy="100" r="98" fill="#161616"></circle><text fill="#F4F1EA" font-family="Space Grotesk" font-size="17" font-weight="700" letter-spacing="4"><textPath href="#c">AVAILABLE FOR PROJECTS • STOCKHOLM • </textPath></text></svg>
+      <span style="position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; font-family: Anton, sans-serif; font-size: 44px; color: #2B3BFF">AS</span>
+    </div>
+  </section>
+
+  <div style="display: flex; justify-content: space-between; flex-wrap: wrap; gap: 16px; padding: 0 4vw 24px; font-size: 15px; font-weight: 500; border-bottom: 1.5px solid #161616; margin: 0 4vw">
+    <span>Stockholm, SE</span><span>Founder &amp; CTO — SaveMeal</span><span>Apps · Brands · Social</span><span>Scroll ↓</span>
+  </div>
+
+  <section style="max-width: 1280px; margin: 0 auto; padding: 80px 4vw 100px; display: flex; flex-wrap: wrap; gap: 48px; align-items: center">
+    <img class="pp" src="[ASSET: src/assets/images/ahmed.png]" alt="Ahmed Sharif sitting, smiling" style="flex: 1 1 340px; max-width: 460px; width: 100%; height: auto">
+    <div style="flex: 999 1 460px; min-width: 0">
+      <p class="pp" style="margin: 0; font-size: clamp(28px, 3vw, 44px); line-height: 1.2; font-weight: 500; letter-spacing: -.02em">Hi, I'm Ahmed. I build apps, design brands and make the content that launches them. <span style="color:#2B3BFF">Founder &amp; CTO at SaveMeal</span>, ex-DJ, Hyper Island graduate.</p>
+      <a class="pp" href="/cv/CV.pdf" style="display: inline-flex; margin-top: 36px; padding: 16px 26px; border: 1.5px solid #161616; border-radius: 999px; font-weight: 500">Download CV ↓</a>
+    </div>
+  </section>
+
+  <div style="background: #161616; color: #F4F1EA; padding: 22px 0; overflow: hidden; transform: rotate(-2deg); margin: 0 -2vw">
+    <div class="mq" style="gap: 40px; font-family: Anton, sans-serif; font-size: 42px; text-transform: uppercase">
+      <span>React Native</span><span style="color:#2B3BFF">*</span><span>Next.js</span><span style="color:#2B3BFF">*</span><span>Figma</span><span style="color:#2B3BFF">*</span><span>Photoshop</span><span style="color:#2B3BFF">*</span><span>Instagram</span><span style="color:#2B3BFF">*</span><span>TikTok</span><span style="color:#2B3BFF">*</span><span>Firebase</span><span style="color:#2B3BFF">*</span>
+      <span>React Native</span><span style="color:#2B3BFF">*</span><span>Next.js</span><span style="color:#2B3BFF">*</span><span>Figma</span><span style="color:#2B3BFF">*</span><span>Photoshop</span><span style="color:#2B3BFF">*</span><span>Instagram</span><span style="color:#2B3BFF">*</span><span>TikTok</span><span style="color:#2B3BFF">*</span><span>Firebase</span><span style="color:#2B3BFF">*</span>
+    </div>
+  </div>
+
+  <section id="work" style="max-width: 1280px; margin: 0 auto; padding: 140px 4vw 100px">
+    <h2 class="pp" style="margin: 0 0 56px; font-family: Anton, sans-serif; font-weight: 400; text-transform: uppercase; font-size: clamp(64px, 9vw, 150px); line-height: .9">Things I <span style="color:#2B3BFF">built</span></h2>
+    <div class="bento" style="display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 28px">
+      <sc-for list="{{work}}" as="w" hint-placeholder-count="6">
+        <a class="tile pp" href="{{w.link}}" style="grid-column: span {{w.span}}; display: flex; flex-direction: column; border: 1.5px solid #161616; border-radius: 18px; overflow: hidden; background: #FFFFFF">
+          <div style="height: 380px; overflow: hidden; border-bottom: 1.5px solid #161616; background: #E6E2D8">
+            <img src="{{w.img}}" alt="{{w.name}} screenshot" style="width: 100%; height: 100%; object-fit: cover; object-position: top; display: block">
+          </div>
+          <div style="display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 20px 22px">
+            <span style="font-family: Anton, sans-serif; font-size: 30px; text-transform: uppercase">{{w.name}}</span>
+            <span style="font-size: 13px; border: 1.5px solid #161616; border-radius: 999px; padding: 6px 12px; white-space: nowrap">{{w.stack}}</span>
+          </div>
+        </a>
+      </sc-for>
+    </div>
+  </section>
+
+  <section id="some" style="background: #2B3BFF; color: #F4F1EA; padding: 140px 4vw 160px; overflow: hidden">
+    <div style="max-width: 1280px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 64px; align-items: center">
+      <div style="flex: 1 1 420px; min-width: 0">
+        <h2 class="pp" style="margin: 0; font-family: Anton, sans-serif; font-weight: 400; text-transform: uppercase; font-size: clamp(72px, 10vw, 170px); line-height: .86">Design<br>&amp; SoMe</h2>
+        <p class="pp" style="margin: 32px 0 40px; max-width: 460px; font-size: 18px; line-height: 1.6">Brand identities, app UI and scroll-stopping social content for Instagram, TikTok and LinkedIn — designed in Figma and Photoshop, shipped on schedule.</p>
+        <div class="pp" style="display: flex; flex-wrap: wrap; gap: 10px">
+          <sc-for list="{{caps}}" as="c" hint-placeholder-count="6">
+            <span style="border: 1.5px solid #F4F1EA; border-radius: 999px; padding: 10px 18px; font-size: 15px">{{c}}</span>
+          </sc-for>
+        </div>
+      </div>
+      <div class="fan" style="flex: 1 1 480px; position: relative; height: 520px">
+        <sc-for list="{{posts}}" as="p" hint-placeholder-count="4">
+          <div class="fc" style="position: absolute; left: 50%; top: 20px; margin-left: -150px; width: 300px; aspect-ratio: 4/5; border-radius: 18px; background: {{p.bg}}; color: {{p.fg}}; border: 1.5px solid #161616; padding: 24px; box-sizing: border-box; display: flex; flex-direction: column; justify-content: space-between; transform: translateX({{p.x}}) rotate({{p.r}}); box-shadow: 0 20px 40px rgba(0,0,0,.2)">
+            <span style="font-size: 12px; font-weight: 700; letter-spacing: .1em">{{p.tag}}</span>
+            <span style="font-family: Anton, sans-serif; font-size: 40px; text-transform: uppercase; line-height: .95">{{p.t}}</span>
+            <span style="font-size: 11px; opacity: .7">[ADD YOUR POST IMAGE]</span>
+          </div>
+        </sc-for>
+      </div>
+    </div>
+  </section>
+
+  <section id="brand" style="max-width: 1280px; margin: 0 auto; padding: 140px 4vw 60px">
+    <div style="display: flex; justify-content: space-between; align-items: flex-end; flex-wrap: wrap; gap: 24px; padding-bottom: 28px; margin-bottom: 28px; border-bottom: 1.5px solid #161616">
+      <div>
+        <span class="pp" style="display: inline-block; font-size: 12px; font-weight: 700; letter-spacing: .14em; border: 1.5px solid #161616; border-radius: 999px; padding: 8px 14px; margin-bottom: 20px">CASE — BRAND IDENTITY</span>
+        <h2 class="pp" style="margin: 0; font-family: Anton, sans-serif; font-weight: 400; text-transform: uppercase; font-size: clamp(64px, 9vw, 150px); line-height: .9">Creatune<span style="color:#2B3BFF">.</span></h2>
+      </div>
+      <p class="pp" style="margin: 0; max-width: 420px; font-size: 17px; line-height: 1.6">My own studio — the company behind client sites like Wilfix. I designed the identity: a dimensional C, a clean wordmark and one line, <b>Create dreams</b>.</p>
+    </div>
+    <div class="pp" style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; margin-bottom: 20px; font-size: 14px">
+      <div><div style="font-size: 12px; font-weight: 700; letter-spacing: .14em; color: #2B3BFF; margin-bottom: 6px">ROLE</div>Logo, identity, website</div>
+      <div><div style="font-size: 12px; font-weight: 700; letter-spacing: .14em; color: #2B3BFF; margin-bottom: 6px">DELIVERABLES</div>Mark · wordmark · icon · light &amp; dark</div>
+      <div><div style="font-size: 12px; font-weight: 700; letter-spacing: .14em; color: #2B3BFF; margin-bottom: 6px">PALETTE</div>Monochrome — black &amp; white</div>
+    </div>
+
+    <div class="sc" style="background: #000000; border-radius: 24px; min-height: 460px; display: flex; flex-direction: column; padding: 28px 32px; color: #F4F1EA; box-sizing: border-box">
+      <div style="display: flex; justify-content: space-between; font-size: 12px; font-weight: 700; letter-spacing: .14em"><span>01 — PRIMARY LOGO</span><span style="opacity: .6">ON DARK</span></div>
+      <div style="flex: 1; display: flex; align-items: center; justify-content: center; min-height: 0; padding: 24px 0"><img src="[ASSET: public/creatune/wordmark-dark.png]" alt="Creatune logo, white on black" style="max-width: 62%; max-height: 300px; width: auto; height: auto"></div>
+      <div style="display: flex; justify-content: space-between; font-size: 14px; opacity: .7"><span>Wordmark + tagline lock-up</span><span>“Create dreams”</span></div>
+    </div>
+
+    <div class="bento" style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; margin-top: 20px">
+      <div class="pp" style="background: #2B3BFF; border-radius: 24px; height: 380px; display: flex; flex-direction: column; padding: 24px 26px; color: #F4F1EA; box-sizing: border-box">
+        <span style="font-size: 12px; font-weight: 700; letter-spacing: .14em">02 — THE MARK</span>
+        <div style="flex: 1; display: flex; align-items: center; justify-content: center; min-height: 0; padding: 24px 0"><img class="sc" src="[ASSET: public/creatune/c-outline.png]" alt="Creatune C mark, outline version" style="max-height: 220px; max-width: 80%; width: auto; height: auto"></div>
+        <span style="font-size: 14px; opacity: .85">Dimensional C, outline variant</span>
+      </div>
+      <div class="pp" style="background: #FFFFFF; border: 1.5px solid #161616; border-radius: 24px; height: 380px; display: flex; flex-direction: column; padding: 24px 26px; box-sizing: border-box">
+        <span style="font-size: 12px; font-weight: 700; letter-spacing: .14em">03 — ON LIGHT</span>
+        <div style="flex: 1; display: flex; align-items: center; justify-content: center; min-height: 0; padding: 24px 0"><img src="[ASSET: public/creatune/wordmark-light.png]" alt="Creatune logo, black on white" style="max-width: 88%; max-height: 200px; width: auto; height: auto"></div>
+        <span style="font-size: 14px; color: #555">Documents, quotes, the web</span>
+      </div>
+      <div class="pp" style="background: #E6E2D8; border: 1.5px solid #161616; border-radius: 24px; height: 380px; display: flex; flex-direction: column; padding: 24px 26px; box-sizing: border-box">
+        <span style="font-size: 12px; font-weight: 700; letter-spacing: .14em">04 — APP ICON</span>
+        <div style="flex: 1; display: flex; align-items: center; justify-content: center; min-height: 0; padding: 24px 0; gap: 18px; align-items: flex-end">
+          <div class="sc" style="width: 140px; height: 140px; border-radius: 32px; background: #2B3BFF; display: flex; align-items: center; justify-content: center; box-shadow: 0 18px 40px rgba(43,59,255,.3)"><img src="[ASSET: public/creatune/c-icon.png]" alt="Creatune app icon" style="height: 98px; width: auto; display: block"></div>
+          <div style="width: 76px; height: 76px; border-radius: 18px; background: #FFFFFF; border: 1.5px solid #161616; display: flex; align-items: center; justify-content: center"><img src="[ASSET: public/creatune/c-icon.png]" alt="" style="height: 52px; width: auto; display: block"></div>
+          <div style="width: 40px; height: 40px; border-radius: 10px; background: #D9FF3F; border: 1.5px solid #161616; display: flex; align-items: center; justify-content: center"><img src="[ASSET: public/creatune/c-icon.png]" alt="" style="height: 27px; width: auto; display: block"></div>
+        </div>
+        <span style="font-size: 14px; color: #555">Scales from 1024 px to favicon</span>
+      </div>
+    </div>
+
+    <div class="pp" style="display: flex; flex-wrap: wrap; gap: 20px; margin-top: 20px">
+      <div style="flex: 1 1 520px; position: relative; background: #161616; border-radius: 24px; min-height: 460px; overflow: hidden; color: #F4F1EA">
+        <span style="position: absolute; left: 28px; top: 24px; font-size: 12px; font-weight: 700; letter-spacing: .14em">05 — PRINT <span style="opacity: .5">(MOCKUP)</span></span>
+        <div style="position: absolute; left: 50%; top: 52%; width: 340px; aspect-ratio: 85/55; margin: -110px 0 0 -120px; background: #2B3BFF; border-radius: 12px; transform: rotate(9deg); box-shadow: 0 30px 60px rgba(0,0,0,.5); display: flex; align-items: center; justify-content: center">
+          <img src="[ASSET: public/creatune/c-outline.png]" alt="" style="height: 120px; width: auto; display: block">
+        </div>
+        <div style="position: absolute; left: 50%; top: 52%; width: 340px; aspect-ratio: 85/55; margin: -90px 0 0 -250px; background: #FFFFFF; border-radius: 12px; transform: rotate(-5deg); box-shadow: 0 30px 60px rgba(0,0,0,.55); padding: 20px 22px; box-sizing: border-box; display: flex; flex-direction: column; justify-content: space-between; color: #161616">
+          <img src="[ASSET: public/creatune/wordmark-light.png]" alt="Creatune business card, front" style="width: 168px; height: auto; display: block; margin: -6px 0 0 -6px">
+          <div style="display: flex; justify-content: space-between; align-items: flex-end; border-top: 1px solid #161616; padding-top: 10px">
+            <div style="font-size: 11px; line-height: 1.5"><b style="font-size: 13px">Ahmed Sharif</b><br>Founder · Frontend &amp; design</div>
+            <div style="font-size: 10px; text-align: right; line-height: 1.5">ahmed.sharif@live.se<br>Stockholm, SE</div>
+          </div>
+        </div>
+      </div>
+      <div style="flex: 1 1 420px; border: 1.5px solid #161616; border-radius: 24px; padding: 24px 28px; box-sizing: border-box; display: flex; flex-direction: column; gap: 18px; min-height: 460px; background: #FFFFFF">
+        <span style="font-size: 12px; font-weight: 700; letter-spacing: .14em">06 — SOCIAL &amp; WEB <span style="opacity: .5">(MOCKUP)</span></span>
+        <div style="display: flex; align-items: center; gap: 16px">
+          <div style="width: 64px; height: 64px; border-radius: 50%; background: #2B3BFF; display: flex; align-items: center; justify-content: center; flex: 0 0 auto"><img src="[ASSET: public/creatune/c-icon.png]" alt="" style="height: 40px; width: auto; display: block"></div>
+          <div style="flex: 1; font-size: 14px; line-height: 1.4"><b>creatune</b><br><span style="color: #555">Create dreams · Web &amp; design studio</span></div>
+          <span style="background: #161616; color: #F4F1EA; border-radius: 8px; padding: 8px 14px; font-size: 13px; font-weight: 500">Follow</span>
+        </div>
+        <div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px">
+          <div style="aspect-ratio: 1; border-radius: 6px; display: flex; align-items: center; justify-content: center; overflow: hidden; background: #2B3BFF"><img src="[ASSET: public/creatune/c-outline.png]" alt="" style="height: 58%; width: auto; display: block"></div>
+          <div style="aspect-ratio: 1; border-radius: 6px; display: flex; align-items: center; justify-content: center; overflow: hidden; background: #FFFFFF; border: 1px solid #DDD9CF"><img src="[ASSET: public/creatune/wordmark-light.png]" alt="" style="width: 84%; height: auto; display: block"></div>
+          <div style="aspect-ratio: 1; border-radius: 6px; display: flex; align-items: center; justify-content: center; overflow: hidden; background: #D9FF3F; font-family: Anton, sans-serif; font-size: 22px; text-transform: uppercase; line-height: .95; color: #161616; text-align: center; padding: 8px">Create<br>dreams</div>
+          <div style="aspect-ratio: 1; border-radius: 6px; display: flex; align-items: center; justify-content: center; overflow: hidden; background: #000000"><img src="[ASSET: public/creatune/wordmark-dark.png]" alt="" style="width: 92%; height: auto; display: block"></div>
+          <div style="aspect-ratio: 1; border-radius: 6px; display: flex; align-items: center; justify-content: center; overflow: hidden; background: #E6E2D8"><img src="[ASSET: public/creatune/c-icon.png]" alt="" style="height: 56%; width: auto; display: block"></div>
+          <div style="aspect-ratio: 1; border-radius: 6px; display: flex; align-items: center; justify-content: center; overflow: hidden; background: #161616; color: #F4F1EA; font-size: 12px; font-weight: 500; text-align: center; padding: 10px; line-height: 1.3">New site<br>live ↗</div>
+        </div>
+        <div style="margin-top: auto; display: flex; justify-content: space-between; align-items: center; gap: 12px; border: 1.5px solid #161616; border-radius: 12px; padding: 8px 10px 8px 14px; font-size: 13px">
+          <img src="[ASSET: public/creatune/wordmark-light.png]" alt="" style="height: 46px; width: auto; display: block">
+          <span style="display: flex; gap: 14px; align-items: center"><span>Work</span><span>About</span><span style="background: #2B3BFF; color: #F4F1EA; border-radius: 999px; padding: 8px 14px">Start a project</span></span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section style="max-width: 1280px; margin: 0 auto; padding: 100px 4vw 60px">
+    <h2 class="pp" style="margin: 0 0 32px; font-family: Anton, sans-serif; font-weight: 400; text-transform: uppercase; font-size: clamp(64px, 9vw, 150px); line-height: .9">Been <span style="color:#2B3BFF">there</span></h2>
+    <sc-for list="{{jobs}}" as="j" hint-placeholder-count="6">
+      <div class="xp pp" style="display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 8px 24px; padding: 22px 16px; border-top: 1.5px solid #161616">
+        <span style="font-family: Anton, sans-serif; text-transform: uppercase; font-size: clamp(30px, 3.6vw, 52px); line-height: 1">{{j.role}}</span>
+        <span style="font-size: 17px; font-weight: 500">{{j.where}} · {{j.date}}</span>
+        <span style="flex: 1 1 100%; font-size: 15px; line-height: 1.5; max-width: 720px; opacity: .8">{{j.d}}</span>
+      </div>
+    </sc-for>
+    <div class="pp" style="display: flex; flex-wrap: wrap; gap: 10px; margin-top: 40px; font-size: 15px; font-weight: 500">
+      <span style="background: #161616; color: #F4F1EA; border-radius: 999px; padding: 10px 18px">Frontend Developer — Hyper Island, 2023–2025</span>
+      <span style="border: 1.5px solid #161616; border-radius: 999px; padding: 10px 18px">Swedish · English · Somali</span>
+    </div>
+  </section>
+
+  <section id="hi" style="padding: 140px 4vw 48px; text-align: center">
+    <p class="pp" style="margin: 0 0 12px; font-size: 18px">Got a project, a brand or a launch?</p>
+    <a href="mailto:ahmed.sharif@live.se" class="lt" style="display: block; font-family: Anton, sans-serif; text-transform: uppercase; font-size: clamp(120px, 24vw, 380px); line-height: .85; color: #161616"><span>Say</span> <span style="color: #2B3BFF; animation-delay: .1s">hi.</span></a>
+    <p style="margin: 24px 0 0; font-size: 20px; font-weight: 500">ahmed.sharif@live.se</p>
+    <div style="display: flex; justify-content: space-between; flex-wrap: wrap; gap: 16px; margin-top: 100px; font-size: 14px; border-top: 1.5px solid #161616; padding-top: 20px">
+      <span>© 2026 Ahmed Sharif</span>
+      <span style="display: flex; gap: 22px"><a href="https://github.com/Sheriff702">GitHub</a><a href="https://www.linkedin.com/in/sheriff702/">LinkedIn</a><a href="https://twitter.com/svarta_shunon">X</a></span>
+    </div>
+  </section>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":8400}}'>
+class Component extends DCLogic {
+  renderVals() {
+    return {
+      work: [
+        { name: 'Wiggle App', span: 4, stack: 'React Native', img: '[ASSET: src/assets/images/thewiggleapp.webp]', link: 'https://thewiggleapp.com/' },
+        { name: 'Frimark', span: 2, stack: 'React · PWA', img: '[ASSET: src/assets/images/frimark.webp]', link: 'https://zippy-parfait-feebde.netlify.app/' },
+        { name: 'DJ Jusuf', span: 2, stack: 'Web', img: '[ASSET: src/assets/images/djpage.webp]', link: 'https://dj-jusuf.netlify.app/' },
+        { name: 'Hypernetwork', span: 4, stack: 'React', img: '[ASSET: src/assets/images/hypernetwork.webp]', link: 'https://hypernetworkfed25.github.io/hypernetwork' },
+        { name: 'Issue Tracker', span: 3, stack: 'Next.js · Node', img: '[ASSET: src/assets/images/issue-tracker.webp]', link: 'https://issuetracker-team8.vercel.app/' },
+        { name: 'Artemareon', span: 3, stack: 'JavaScript', img: '[ASSET: src/assets/images/Moon.png]', link: 'https://hyperispace.github.io/artemareon/' }
+      ],
+      caps: ['Brand identity', 'UI / UX', 'Instagram', 'TikTok', 'LinkedIn', 'Campaigns', 'Figma', 'Photoshop'],
+      jobs: [
+        { role: 'Co-Founder & CTO', where: 'SaveMeal AB', date: '2025 — now', d: 'A digital service for restaurants — sales, customer flows and time-limited offers. I lead all technical development.' },
+        { role: 'Bartender', where: 'Haymarket by Scandic', date: '2025 — now', d: 'High-tempo hotel bar with international guests — drinks, service, events and large parties.' },
+        { role: 'COO', where: 'Tayst', date: 'May — Oct 2025', d: 'Ran operations and product development, coordinating production, design and marketing.' },
+        { role: 'Systems Developer', where: 'Wrenchlane', date: '2024 — 2025', d: 'Built the company website and mobile app in a startup environment.' },
+        { role: 'Restaurant Manager & Co-owner', where: 'Pastell', date: '2023 — 2024', d: 'Managed and co-owned a group of three restaurants — the business was sold in 2024.' },
+        { role: 'Founder', where: 'Creatune (own studio)', date: 'Sole proprietorship', d: 'My frontend and design studio — client websites such as Wilfix, plus the Creatune identity itself.' },
+        { role: 'Production Manager', where: 'PostNord', date: '2017 — 2021', d: 'Scheduling and payroll for around 100 employees.' },
+        { role: 'DJ', where: 'Worldwide', date: '2011 — now', d: 'Thirteen-plus years reading rooms and building sets.' }
+      ],
+      posts: [
+        { tag: 'BRAND', t: 'Logo kit', bg: '#F4F1EA', fg: '#161616', r: '-14deg', x: '-150px' },
+        { tag: 'TIKTOK', t: 'Behind the build', bg: '#161616', fg: '#F4F1EA', r: '-5deg', x: '-50px' },
+        { tag: 'STORY', t: 'Tonight only', bg: '#D9FF3F', fg: '#161616', r: '5deg', x: '50px' },
+        { tag: 'INSTAGRAM', t: 'Your table is waiting', bg: '#F4F1EA', fg: '#161616', r: '14deg', x: '150px' }
+      ]
+    };
+  }
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,191 @@
+/*
+  Motion from design/kinetic-reference.html.
+  Entrances only have a `from` frame and hero slides only apply with scroll support, so the resting state is the plain
+  style: without view() support, or with reduced motion, all content shows.
+*/
+
+/* Keyframes */
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+@keyframes mq {
+  to { transform: translateX(-50%); }
+}
+@keyframes slide-left {
+  to { transform: translateX(-22vw); }
+}
+@keyframes slide-right {
+  from { transform: translateX(-22vw); }
+}
+/* One of four identical copies, so the loop has no visible seam */
+@keyframes loop {
+  to { transform: translateX(-25%); }
+}
+@keyframes pulse {
+  50% { opacity: 0.45; transform: scale(1.2); }
+}
+@keyframes pop {
+  from { opacity: 0; transform: translateY(80px) rotate(6deg); }
+}
+@keyframes fan {
+  from { transform: none; }
+}
+@keyframes dropin {
+  from { transform: translateY(-120%); }
+}
+@keyframes hoist {
+  from { transform: translateY(-125%); }
+}
+@keyframes gather-before {
+  from { flex-grow: var(--pos); }
+}
+@keyframes gather-after {
+  from { flex-grow: calc(1 - var(--pos)); }
+}
+@keyframes reveal {
+  from { clip-path: inset(100% 0 0 0); }
+  to { clip-path: inset(0); }
+}
+@keyframes swatch {
+  from { transform: translateY(100%); }
+}
+@keyframes scl {
+  from { opacity: 0.3; transform: scale(0.7); }
+}
+@keyframes rot {
+  from { transform: rotate(-90deg) scale(0.6); }
+}
+
+/* On load */
+.ring {
+  animation: spin 14s linear infinite;
+}
+.mq {
+  display: flex;
+  width: max-content;
+  animation: mq 66s linear infinite;
+}
+.loop {
+  display: flex;
+  width: max-content;
+  animation: loop 30s linear infinite;
+}
+.loop--right {
+  animation-direction: reverse;
+}
+.lt > span {
+  display: inline-block;
+  animation: dropin 0.9s cubic-bezier(0.3, 1.4, 0.5, 1) both;
+}
+
+/* Each row is a mask: the word stays hidden above it and is lowered into view.
+   The sides stay open so nothing is cut horizontally. */
+.hoist {
+  clip-path: inset(-0.04em -100vw);
+}
+.hoist > span {
+  display: inline-block;
+  animation: hoist 1.1s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+/* 1. words are lowered (.hoist)  2. they gather on the left  3. portrait appears */
+.gather::before {
+  animation: gather-before 1.1s cubic-bezier(0.7, 0, 0.2, 1) 1.9s both;
+}
+.gather::after {
+  animation: gather-after 1.1s cubic-bezier(0.7, 0, 0.2, 1) 1.9s both;
+}
+.reveal {
+  animation: reveal 1.2s cubic-bezier(0.7, 0, 0.2, 1) 2.7s both;
+}
+.pulse {
+  display: inline-block;
+  animation: pulse 1.6s ease-in-out infinite;
+}
+
+/* Hover. Lifts use `translate` so they never clash with transform animations. */
+.fc {
+  transition: translate 0.4s;
+}
+.fc:hover {
+  translate: 0 -20px;
+}
+.tile {
+  transition: translate 0.4s, box-shadow 0.4s;
+}
+.tile:hover,
+.tile:focus-visible {
+  translate: -6px -6px;
+  box-shadow: 10px 10px 0 var(--electric);
+}
+.tile img {
+  transition: transform 0.8s cubic-bezier(0.2, 0.7, 0.1, 1);
+}
+.tile:hover img,
+.tile:focus-visible img {
+  transform: scale(1.06);
+}
+.xp {
+  background: linear-gradient(var(--electric), var(--electric)) no-repeat 0 100% / 100% 0;
+  transition: background-size 0.5s cubic-bezier(0.7, 0, 0.2, 1), color 0.3s;
+}
+.xp:hover {
+  background-size: 100% 100%;
+  color: var(--paper);
+}
+
+/* On scroll */
+@supports (animation-timeline: view()) {
+  /* Page scroll pushes the looping hero rows further apart. */
+  .sl {
+    animation: slide-left linear both;
+    animation-timeline: scroll(root);
+    animation-range: 0 100vh;
+  }
+  .sr {
+    animation: slide-right linear both;
+    animation-timeline: scroll(root);
+    animation-range: 0 100vh;
+  }
+  .pp {
+    animation: pop linear both;
+    animation-timeline: view();
+    animation-range: entry 0% cover 30%;
+  }
+  .fan .fc {
+    animation: fan linear both;
+    animation-timeline: view();
+    animation-range: entry 30% cover 60%;
+  }
+  .sw {
+    animation: swatch linear both;
+    animation-timeline: view();
+    animation-range: entry 0% cover 35%;
+  }
+  .sc {
+    animation: scl linear both;
+    animation-timeline: view();
+    animation-range: entry 0% cover 50%;
+  }
+  .ro {
+    animation: rot linear both;
+    animation-timeline: view();
+    animation-range: entry 0% cover 50%;
+  }
+}
+
+/* Off switch: reduced motion and print */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+@media print {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+  }
+}

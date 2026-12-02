@@ -1,0 +1,170 @@
+.panel {
+  display: flex;
+  flex: 1 1 420px;
+  flex-direction: column;
+  gap: 18px;
+  min-width: 0;
+  min-height: 460px;
+  padding: 24px 28px;
+  border: var(--line);
+  border-radius: var(--radius-panel);
+  background: var(--white);
+}
+
+.label {
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+}
+
+.soft {
+  opacity: 0.7;
+}
+
+.muted {
+  color: var(--muted);
+}
+
+.content {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.profile {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 16px;
+}
+
+.avatar {
+  display: flex;
+  flex: none;
+  align-items: center;
+  justify-content: center;
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  background: var(--electric);
+}
+
+.avatar img {
+  display: block;
+  width: auto;
+  height: 40px;
+}
+
+.bio {
+  flex: 1 1 150px;
+  min-width: 0;
+  font-size: 14px;
+  line-height: 1.4;
+}
+
+.follow {
+  padding: 8px 14px;
+  border-radius: 8px;
+  background: var(--ink);
+  color: var(--paper);
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.feed {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 6px;
+}
+
+.feed > div {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  aspect-ratio: 1;
+  min-width: 0;
+  overflow: clip;
+  border-radius: 6px;
+  text-align: center;
+}
+
+.mark {
+  display: block;
+  width: 46%;
+  height: auto;
+}
+
+.wordmark {
+  display: block;
+  width: 86%;
+  height: auto;
+}
+
+.blue {
+  background: var(--electric);
+}
+
+.white {
+  border: 1px solid #ddd9cf;
+}
+
+.volt {
+  padding: 8px;
+  background: var(--volt);
+  font-family: var(--font-display);
+  font-size: 22px;
+  line-height: 0.95;
+  text-transform: uppercase;
+}
+
+.black {
+  background: #000;
+}
+
+.sand {
+  background: var(--sand);
+}
+
+.ink {
+  padding: 10px;
+  background: var(--ink);
+  color: var(--paper);
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 1.3;
+}
+
+.bar {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-top: auto;
+  padding: 8px 10px 8px 14px;
+  border: var(--line);
+  border-radius: 12px;
+  font-size: 13px;
+}
+
+.barLogo {
+  display: block;
+  width: auto;
+  height: 46px;
+}
+
+.barNav {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 14px;
+}
+
+.cta {
+  padding: 8px 14px;
+  border-radius: var(--radius-pill);
+  background: var(--electric);
+  color: var(--paper);
+  white-space: nowrap;
+}

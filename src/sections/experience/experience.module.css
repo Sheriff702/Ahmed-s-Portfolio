@@ -1,0 +1,59 @@
+.section {
+  max-width: var(--page);
+  margin: 0 auto;
+  padding: 100px var(--gutter) 60px;
+}
+
+.heading {
+  margin-bottom: 32px;
+}
+
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 8px 24px;
+  padding: 22px 16px;
+  border-top: var(--line);
+}
+
+/* Switch text colour as the fill passes the middle of the row */
+.section .row {
+  transition: background-size 0.5s cubic-bezier(0.7, 0, 0.2, 1), color 0.15s 0.15s;
+}
+
+.role {
+  min-width: 0;
+  font-size: clamp(30px, 3.6vw, 52px);
+  line-height: 1;
+}
+
+.meta {
+  font-size: 17px;
+  font-weight: 500;
+}
+
+.desc {
+  flex: 0 0 100%;
+  padding-right: max(0px, calc(100% - 720px));
+  font-size: 15px;
+  line-height: 1.5;
+  opacity: 0.8;
+}
+
+.row:hover .desc {
+  opacity: 1;
+}
+
+.facts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 40px;
+  font-size: 15px;
+}
+
+.facts li {
+  max-width: 100%;
+}

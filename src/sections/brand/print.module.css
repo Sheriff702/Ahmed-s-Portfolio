@@ -1,0 +1,94 @@
+.panel {
+  position: relative;
+  flex: 1 1 520px;
+  min-width: 0;
+  min-height: 460px;
+  overflow: clip;
+  border-radius: var(--radius-panel);
+  background: var(--ink);
+  color: var(--paper);
+  container-type: inline-size;
+}
+
+.label {
+  position: absolute;
+  top: 24px;
+  left: 28px;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+}
+
+.soft {
+  opacity: 0.7;
+}
+
+/* --u is one design pixel; it shrinks when the panel is under 560px wide */
+.stage {
+  --u: min(1px, calc(100cqw / 560));
+  position: absolute;
+  inset: 0;
+}
+
+.card {
+  position: absolute;
+  top: 52%;
+  left: 50%;
+  width: calc(340 * var(--u));
+  aspect-ratio: 85 / 55;
+  border-radius: calc(12 * var(--u));
+}
+
+.back {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: calc(-110 * var(--u)) 0 0 calc(-105 * var(--u));
+  background: var(--electric);
+  box-shadow: 0 30px 60px rgb(0 0 0 / 50%);
+  transform: rotate(9deg);
+}
+
+.mark {
+  display: block;
+  width: auto;
+  height: calc(120 * var(--u));
+}
+
+.front {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  margin: calc(-90 * var(--u)) 0 0 calc(-235 * var(--u));
+  padding: calc(20 * var(--u)) calc(22 * var(--u));
+  background: var(--white);
+  color: var(--ink);
+  box-shadow: 0 30px 60px rgb(0 0 0 / 55%);
+  transform: rotate(-5deg);
+}
+
+.wordmark {
+  display: block;
+  width: calc(168 * var(--u));
+  height: auto;
+  margin: calc(-6 * var(--u)) 0 0 calc(-6 * var(--u));
+}
+
+.details {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  padding-top: calc(10 * var(--u));
+  border-top: 1px solid var(--ink);
+  font-size: calc(11 * var(--u));
+  line-height: 1.5;
+}
+
+.details b {
+  font-size: calc(13 * var(--u));
+}
+
+.contact {
+  font-size: calc(10 * var(--u));
+  text-align: right;
+}

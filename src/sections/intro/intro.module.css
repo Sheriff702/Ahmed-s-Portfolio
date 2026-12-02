@@ -1,0 +1,53 @@
+.intro {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 34fr) minmax(0, 66fr);
+  align-items: center;
+  gap: clamp(32px, 4vw, 96px);
+  padding: clamp(80px, 7vw, 160px) max(var(--gutter), 4vw);
+}
+
+.portrait {
+  justify-self: center;
+  width: auto;
+  max-width: 100%;
+  height: auto;
+  max-height: 78vh;
+}
+
+.text {
+  min-width: 0;
+}
+
+.lead {
+  /* Clears the badge in the top right corner */
+  padding-top: clamp(0px, 7vw, 250px);
+  font-size: clamp(28px, 4.2vw, 104px);
+  font-weight: 500;
+  line-height: 1.12;
+  letter-spacing: -0.02em;
+}
+
+.cv {
+  margin-top: clamp(32px, 2.6vw, 56px);
+  padding: clamp(16px, 1.2vw, 26px) clamp(26px, 2vw, 44px);
+  font-size: clamp(16px, 1.2vw, 26px);
+}
+
+@media (max-width: 820px) {
+  .intro {
+    grid-template-columns: minmax(0, 1fr);
+    padding-block: 72px 96px;
+  }
+
+  .portrait {
+    justify-self: start;
+    width: 68%;
+    max-height: none;
+  }
+
+  .lead {
+    padding-top: 0;
+    font-size: clamp(30px, 8vw, 52px);
+  }
+}
