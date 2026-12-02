@@ -1,6 +1,7 @@
 import Image from "next/image";
 // VERSION A also needs heroRows
 import { heroPortrait, heroWords } from "../../content_option";
+import { Badge } from "../../components/badge";
 import styles from "./hero.module.css";
 
 /* VERSION A (rolling rows): uncomment together with the block below.
@@ -12,7 +13,7 @@ const COPIES = [0, 1, 2, 3];
 
 // VERSION B: where each word lands first. 0 = far left, 1 = far right.
 // After that all words gather on the left and the portrait appears.
-const POSITION = [0.93, 0.12, 0.8, 0.22];
+const POSITION = [0.93, 0.02, 0.8, 0.002];
 
 export function Hero() {
   return (
@@ -48,11 +49,11 @@ export function Hero() {
         */}
 
         {/* VERSION B */}
-        {heroWords.map(({ word, prefix }, i) => (
+        {heroWords.map(({ word, prefix, indent = "0.4em" }, i) => (
           <div
             key={word}
-            className={`hoist gather ${styles.still} ${i === 1 ? "accent" : ""}`}
-            style={{ "--pos": POSITION[i] }}
+            className={`hoist gather ${styles.still} ${i === 0 ? "accent" : ""}${i === 2 ? "mark" : ""}`}
+            style={{ "--pos": POSITION[i], "--indent": indent }}
           >
             <span
               className={styles.word}
@@ -68,10 +69,11 @@ export function Hero() {
         <Image
           src={heroPortrait}
           alt="Ahmed Sharif smiling, in a black shirt and red braces, in an office lounge"
-          sizes="(max-width: 720px) 100vw, 75vw"
+          sizes="(max-width: 700px) 100vw, 65vw"
           priority
         />
       </div>
+      <Badge id="badge-hero" className={`badge-in ${styles.badge}`} />
     </section>
   );
 }

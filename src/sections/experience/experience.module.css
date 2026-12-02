@@ -5,7 +5,7 @@
 }
 
 .heading {
-  margin-bottom: 32px;
+  margin-bottom: 38px;
 }
 
 .row {
@@ -20,7 +20,9 @@
 
 /* Switch text colour as the fill passes the middle of the row */
 .section .row {
-  transition: background-size 0.5s cubic-bezier(0.7, 0, 0.2, 1), color 0.15s 0.15s;
+  transition:
+    background-size 0.5s cubic-bezier(0.7, 0, 0.2, 1),
+    color 0.15s 0.15s;
 }
 
 .role {

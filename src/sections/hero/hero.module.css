@@ -8,7 +8,7 @@
   font-family: var(--font-display);
   /* VERSION A: font-size: max(min(90px, 22vw), min(13.5vw, (100svh - var(--header-h) - 146px) / 3.44)); */
   /* VERSION B: the words leave room for the portrait */
-  font-size: min(11.7vw, (100svh - var(--header-h) - 150px) / 3.8);
+  font-size: min(11.7vw, (100svh - var(--header-h) - 150px) / 4.05);
   line-height: 0.86;
   text-transform: uppercase;
   white-space: nowrap;
@@ -21,14 +21,14 @@
 /* VERSION B: --pos shares out the free space left and right of the word */
 .still {
   display: flex;
-  line-height: 0.95;
+  line-height: 1;
   padding-inline: var(--gutter);
 }
 
 /* Rests on the left. The .gather animation starts from --pos. */
 .still::before {
   content: "";
-  flex: 0 0 0;
+  flex: 0 0 var(--indent);
 }
 
 .still::after {
@@ -36,12 +36,17 @@
   flex: 1 0 0;
 }
 
-/* Small "SoMe", on the baseline of the word it belongs to */
+/* Small "SoMe", turned 90 degrees so it climbs the C from bottom to top */
 .prefix {
-  margin-right: 0.2em;
+  display: inline-block;
+  writing-mode: vertical-rl;
+  transform: rotate(180deg);
+  margin-right: -0.2em;
   font-family: var(--font-body);
   font-size: 0.29em;
-  font-weight: 700;
+  font-weight: 800;
+  line-height: 0.9;
+  color: var(--orange);
   letter-spacing: -0.02em;
   text-transform: none;
 }
@@ -52,7 +57,7 @@
   top: 0;
   right: 0;
   bottom: 0;
-  width: 50%;
+  width: 45%;
 }
 
 .figure img {
@@ -61,6 +66,11 @@
   height: 100%;
   object-fit: cover;
   object-position: 62% 30%;
+}
+
+/* Top right corner of the photo */
+.badge {
+  z-index: 1;
 }
 
 .copy {
@@ -89,6 +99,11 @@
   }
 
   /* Full-width photo in the space under the words */
+  /* Moves to the intro on mobile */
+  .badge {
+    display: none;
+  }
+
   .figure {
     position: relative;
     flex: 1 1 0;

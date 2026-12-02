@@ -127,7 +127,7 @@ a:hover {
 }
 
 .title {
-  font-size: clamp(64px, 9vw, 150px);
+  font-size: clamp(60px, 9vw, 130px);
   line-height: 0.9;
 }
 
@@ -142,7 +142,12 @@ a:hover {
   color: var(--ink);
   padding: 0 0.12em;
 }
-
+/* White as a highlight behind text */
+.markWhite {
+  background: var(--ink);
+  color: var(--paper);
+  padding: 0 0.12em;
+}
 .pill {
   display: inline-flex;
   align-items: center;

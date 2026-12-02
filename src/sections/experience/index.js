@@ -5,7 +5,8 @@ export function Experience() {
   return (
     <section className={styles.section}>
       <h2 className={`pp title ${styles.heading}`}>
-        Been <span className="accent">there</span>
+        Been <span className="accent">there.</span> Done{" "}
+        <span className="accent">that.</span>
       </h2>
       <ul>
         {jobs.map(({ role, where, date, d }) => (
@@ -19,7 +20,9 @@ export function Experience() {
         ))}
       </ul>
       <ul className={`pp ${styles.facts}`} aria-label="Education and languages">
-        <li className="pill pill--ink">Frontend Developer — Hyper Island, 2023–2025</li>
+        <li className="pill pill--ink">
+          Frontend Developer — Hyper Island, 2023–2025
+        </li>
         <li className="pill">Swedish · English · Somali</li>
       </ul>
     </section>

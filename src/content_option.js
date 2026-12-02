@@ -1,5 +1,5 @@
 import img from "./assets/images/ahmed-cutout.webp";
-import heroImg from "./assets/images/ahmed-office.webp";
+import heroImg from "./assets/images/ahmedny.jpg";
 import img2 from "./assets/images/thewiggleapp.webp";
 import img3 from "./assets/images/djpage.webp";
 import img4 from "./assets/images/hypernetwork.webp";
@@ -18,6 +18,13 @@ const meta = {
 };
 
 const portrait = img;
+const intro = {
+  hello: "Hi, I’m Ahmed",
+  lead: "I design it, build it and make people care about it —",
+  highlight: "from first sketch to launch day.",
+  text: "Thirteen years as a DJ taught me to read a room. Now I read users — and lead the tech at SaveMeal, a platform that helps restaurants fill their tables.",
+  tags: ["Founder & CTO, SaveMeal", "Creatune studio", "Ex-DJ", "Hyper Island"],
+};
 const heroPortrait = heroImg;
 const cv = "/cv/CV.pdf";
 
@@ -82,18 +89,23 @@ const heroRows = [
   ["Founder", "Entrepreneur"],
 ];
 
-// Still hero words. `prefix` is set small in front of the word.
+// Still hero words. `prefix` is set small in front of the word,
+// `indent` is how far from the left edge it rests.
 const heroWords = [
-  { word: "Developer" },
-  { word: "Designer" },
-  { word: "Creator", prefix: "SoMe" },
-  { word: "Founder" },
+  { word: "Designer", indent: "0.4em" },
+  { word: "Creator", prefix: "SoMe", indent: "1.6em" },
+  { word: "Developer", indent: "0.4em" },
+  { word: "Founder", indent: "1.7em" },
 ];
 
-const info = [
-  "Stockholm, SE & London, UK",
-  "Apps · Brands · Social",
-];
+const info = ["Stockholm, SE & London, UK", "Apps · Brands · Social"];
+
+const introBar = {
+  tagline: "I build apps, design brands and create the content that launches them.",
+  place: "Stockholm, SE & London, UK",
+  work: { label: "See work", href: "#work" },
+  start: { label: "Start a project", href: "#hi" },
+};
 
 const marquee = [
   "React Native",
@@ -218,6 +230,7 @@ export {
   meta,
   portrait,
   heroPortrait,
+  intro,
   cv,
   email,
   nav,
@@ -225,6 +238,7 @@ export {
   heroRows,
   heroWords,
   info,
+  introBar,
   marquee,
   caps,
   jobs,
