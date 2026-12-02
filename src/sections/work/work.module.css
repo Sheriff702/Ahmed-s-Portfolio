@@ -26,18 +26,18 @@
   flex-direction: column;
   height: 100%;
   overflow: visible;
-  /* border: var(--line);
+  border: var(--line);
   border-radius: var(--radius-card);
   background: var(--white);
-  color: var(--ink); */
+  color: var(--ink);
 }
 
 .media {
   height: var(--height, clamp(380px, 27vw, 470px));
   overflow: hidden;
-  /* border-bottom: var(--line); */
+  border-bottom: var(--line);
   border-radius: var(--radius-card) var(--radius-card) 0 0;
-  /* background: var(--sand); */
+  background: var(--sand);
 }
 
 .media img {
