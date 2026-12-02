@@ -132,7 +132,7 @@
   transition: translate 0.4s, box-shadow 0.4s;
 }
 .tile:hover,
-.tile:focus-visible {
+.tile:focus-within {
   translate: -6px -6px;
   box-shadow: 10px 10px 0 var(--electric);
 }
@@ -140,7 +140,7 @@
   transition: transform 0.8s cubic-bezier(0.2, 0.7, 0.1, 1);
 }
 .tile:hover img,
-.tile:focus-visible img {
+.tile:focus-within img {
   transform: scale(1.06);
 }
 .xp {

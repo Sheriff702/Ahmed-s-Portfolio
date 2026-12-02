@@ -6,6 +6,15 @@ import img4 from "./assets/images/hypernetwork.webp";
 import img9 from "./assets/images/issue-tracker.webp";
 import img10 from "./assets/images/frimark.webp";
 import img12 from "./assets/images/Moon.webp";
+import savemealImg from "./assets/images/savemeal.webp";
+import wilfixImg from "./assets/images/wilfix.jpeg";
+import pastellImg from "./assets/images/Pastell.jpeg";
+import pondeoImg from "./assets/images/Pondeo.png";
+import andyImg from "./assets/images/carousel.webp";
+import hyperflapperImg from "./assets/images/hyperflapper.webp";
+import fyloImg from "./assets/images/fylo.webp";
+import guessingImg from "./assets/images/guessing.webp";
+import tictactoeImg from "./assets/images/tictactoe.webp";
 
 // Set NEXT_PUBLIC_SITE_URL if the site moves to another domain.
 const meta = {
@@ -37,7 +46,29 @@ const nav = [
   { label: "Say hi", href: "#hi", primary: true },
 ];
 
+// `span` is the width: a row adds up to 6. `github` and `focus` (image crop) are optional.
 const work = [
+  {
+    name: "SaveMeal",
+    span: 4,
+    stack: "React Native",
+    img: savemealImg,
+    link: "https://savemeal.app",
+  },
+  {
+    name: "Wilfix",
+    span: 2,
+    stack: "Vite · Tailwind",
+    img: wilfixImg,
+    link: "https://wilfix.se/",
+  },
+  {
+    name: "Pastell",
+    span: 2,
+    stack: "Next.js · Tailwind",
+    img: pastellImg,
+    link: "https://passwe.netlify.app/",
+  },
   {
     name: "Wiggle App",
     span: 4,
@@ -46,11 +77,26 @@ const work = [
     link: "https://thewiggleapp.com/",
   },
   {
+    name: "Andy Brandy",
+    span: 3,
+    stack: "Next.js · Tailwind",
+    img: andyImg,
+    link: "https://master--andybrandy.netlify.app/",
+  },
+  {
+    name: "Pondeo",
+    span: 3,
+    stack: "React",
+    img: pondeoImg,
+    link: "https://group10pondeo.netlify.app/",
+  },
+  {
     name: "Frimark",
-    span: 2,
+    span: 4,
     stack: "React · PWA",
     img: img10,
     link: "https://zippy-parfait-feebde.netlify.app/",
+    github: "https://github.com/Quantinx/childrensClothesStore",
   },
   {
     name: "DJ Jusuf",
@@ -58,17 +104,19 @@ const work = [
     stack: "Web",
     img: img3,
     link: "https://dj-jusuf.netlify.app/",
+    github: "https://github.com/Sheriff702/Dj-Jusuf",
   },
   {
     name: "Hypernetwork",
-    span: 4,
+    span: 2,
     stack: "React",
     img: img4,
     link: "https://hypernetworkfed25.github.io/hypernetwork",
+    github: "https://github.com/hypernetworkfed25/hypernetwork",
   },
   {
     name: "Issue Tracker",
-    span: 3,
+    span: 4,
     stack: "Next.js · Node",
     img: img9,
     link: "https://issuetracker-team8.vercel.app/",
@@ -79,6 +127,38 @@ const work = [
     stack: "JavaScript",
     img: img12,
     link: "https://hyperispace.github.io/artemareon/",
+  },
+  {
+    name: "Hyperflapper",
+    span: 3,
+    stack: "Web game",
+    img: hyperflapperImg,
+    link: "https://simon-rosengren.github.io/Group-8-Project/",
+    github: "https://github.com/simon-rosengren/Group-8-Project",
+  },
+  {
+    name: "Fylo",
+    span: 2,
+    stack: "HTML · CSS",
+    img: fyloImg,
+    focus: "left top",
+    link: "https://main--fylooland.netlify.app/",
+  },
+  {
+    name: "Guessing Game",
+    span: 2,
+    stack: "JavaScript",
+    img: guessingImg,
+    link: "https://sheriff702.github.io/javascript/",
+    github: "https://github.com/Sheriff702/javascript",
+  },
+  {
+    name: "Tic Tac Toe",
+    span: 2,
+    stack: "React",
+    img: tictactoeImg,
+    link: "https://main--tictagame.netlify.app/",
+    github: "https://github.com/Sheriff702/tic-tac-toe",
   },
 ];
 
