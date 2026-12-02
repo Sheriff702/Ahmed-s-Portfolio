@@ -1,7 +1,7 @@
 import img from "./assets/images/ahmed-cutout.webp";
 import heroImg from "./assets/images/ahmedny.jpg";
 import img2 from "./assets/images/thewiggleapp.webp";
-import img3 from "./assets/images/djpage.webp";
+import img3 from "./assets/images/sheriffbeatz.png";
 import img4 from "./assets/images/hypernetwork.webp";
 import img9 from "./assets/images/issue-tracker.webp";
 import img10 from "./assets/images/frimark.webp";
@@ -103,7 +103,7 @@ const work = [
     span: 2,
     stack: "Web",
     img: img3,
-    link: "https://dj-jusuf.netlify.app/",
+    link: "https://sheriffbeatz.netlify.app/",
     github: "https://github.com/Sheriff702/Dj-Jusuf",
   },
   {
