@@ -103,7 +103,7 @@ const work = [
     span: 2,
     stack: "Web",
     img: img3,
-    link: "https://dj-jusuf.netlify.app/",
+    link: "https://sheriffbeatz.netlify.app/",
     github: "https://github.com/Sheriff702/Dj-Jusuf",
   },
   {
