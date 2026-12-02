@@ -31,6 +31,7 @@
   font-family: var(--font-body);
   font-size: clamp(30px, 3.3vw, 84px);
   font-weight: 500;
+  padding: 0px 40px;
   line-height: 1.12;
   letter-spacing: -0.02em;
   text-transform: none;

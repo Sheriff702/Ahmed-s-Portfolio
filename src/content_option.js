@@ -31,8 +31,8 @@ const meta = {
 const portrait = img;
 const intro = {
   hello: "Hi, I’m Ahmed",
-  lead: "I design it, build it and make people care about it —",
-  highlight: "from first sketch to launch day.",
+  lead: "At Creatune, we make brands impossible to ignore",
+  highlight: "and experiences hard to forget.",
   text: "Thirteen years as a DJ taught me to read a room. Now I read users — and lead the tech at SaveMeal, a platform that helps restaurants fill their tables.",
   tags: ["Founder & CTO, SaveMeal", "Creatune studio", "Ex-DJ", "Hyper Island"],
 };
